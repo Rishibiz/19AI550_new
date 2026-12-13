@@ -1,6 +1,5 @@
 # Ex.No: 10  Implementation of 3D Game – Penalty Kick Game
 
-### DATE: 23-03-2026
 ### REGISTER NUMBER: 212223043005
 
 ## AIM:
